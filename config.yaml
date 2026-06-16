@@ -1,0 +1,14 @@
+credentials:
+  usernames:
+    admin:
+      email: admin123@example.com
+      name: admin
+      password: admin123
+    test:
+      email: test@example.com
+      name: test
+      password: test123
+cookie:
+  name: streamlit-authenticator
+  key: some_random_secret_key
+  expiry_days: 30
